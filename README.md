@@ -67,6 +67,8 @@ These paths are set in `resolve_editor` in `install.sh`. They change between too
 - **Token reduction:** `caveman` (short output).
 - **Context management:** `context-optimization`, `context-compression`, `filesystem-context` (muratcankoylan/Agent-Skills-for-Context-Engineering), and `context-engineering` (addyosmani/agent-skills).
 - **Code quality and workflow:** `code-review-and-quality`, `code-simplification`, `incremental-implementation`, `planning-and-task-breakdown`, `debugging-and-error-recovery` (addyosmani/agent-skills).
+- **Readable code:** `clean-code` (davila7/claude-code-templates): short, direct code with no unnecessary comments.
+- **Code graph:** `codegraphcontext` (see below).
 
 Remove any line you don't want. Each repo can be used on its own line, so you can mix and match.
 
@@ -81,6 +83,14 @@ cd ~/my-project && codegraph init
 ```
 
 It can reduce token use a lot on large codebases, because the agent asks for the relevant symbols and call paths instead of reading whole files.
+
+**CodeGraphContext** (`Shashankss1205/CodeGraphContext`) is in `skills.txt` as a skill, but the skill needs the tool installed once on your machine:
+
+```bash
+pip install codegraphcontext
+```
+
+Use either CodeGraph or CodeGraphContext, not both. They do the same job.
 
 ## Notes
 
