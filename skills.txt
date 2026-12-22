@@ -16,3 +16,10 @@ code-simplification | https://github.com/addyosmani/agent-skills | skills/code-s
 incremental-implementation | https://github.com/addyosmani/agent-skills | skills/incremental-implementation | for any multi-file change: make small steps and verify each one
 planning-and-task-breakdown | https://github.com/addyosmani/agent-skills | skills/planning-and-task-breakdown | before starting any feature or change that touches more than one file
 debugging-and-error-recovery | https://github.com/addyosmani/agent-skills | skills/debugging-and-error-recovery | when a test, build, or runtime error appears
+
+# --- Readable, clean code (no clutter, no unnecessary comments or defensive junk) ---
+clean-code | https://github.com/davila7/claude-code-templates | cli-tool/components/skills/development/clean-code | when writing or editing code, to keep it short, direct, and free of over-engineering and unnecessary comments
+
+# --- Code graph: lets agents find symbols, callers and call paths without reading whole files ---
+# Needs a one-time install: pip install codegraphcontext. The skill teaches the agent how to use it.
+codegraphcontext | https://github.com/Shashankss1205/CodeGraphContext | .cursor/skills/codegraphcontext | when you need to find where a function is used, trace call paths, or search the project structure
