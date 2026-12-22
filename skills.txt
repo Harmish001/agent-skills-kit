@@ -1,0 +1,18 @@
+# One skill per line:  name | git repo URL | subfolder (blank = repo root) | when the agent should use it
+# Lines starting with # are ignored. Every entry below was checked: the SKILL.md exists at the subfolder path.
+
+# --- Token reduction ---
+caveman | https://github.com/JuliusBrussee/caveman | skills/caveman | for all replies, to keep output short and cut tokens; stop only when the user says "normal mode"
+
+# --- Context management ---
+context-optimization | https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering | skills/context-optimization | when a session gets long, large tool output fills the context, or the agent starts losing earlier decisions
+context-compression | https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering | skills/context-compression | when summarizing or compacting long history or large tool results
+filesystem-context | https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering | skills/filesystem-context | when a task has more material than fits in context: write it to files and read only the parts needed
+context-engineering | https://github.com/addyosmani/agent-skills | skills/context-engineering | when starting a task or feeding the agent project files, to decide what context to include
+
+# --- Code quality and workflow ---
+code-review-and-quality | https://github.com/addyosmani/agent-skills | skills/code-review-and-quality | before finishing any code change, and when reviewing a diff
+code-simplification | https://github.com/addyosmani/agent-skills | skills/code-simplification | when code is complex, duplicated, or after a feature is working and needs cleanup
+incremental-implementation | https://github.com/addyosmani/agent-skills | skills/incremental-implementation | for any multi-file change: make small steps and verify each one
+planning-and-task-breakdown | https://github.com/addyosmani/agent-skills | skills/planning-and-task-breakdown | before starting any feature or change that touches more than one file
+debugging-and-error-recovery | https://github.com/addyosmani/agent-skills | skills/debugging-and-error-recovery | when a test, build, or runtime error appears

@@ -1,0 +1,16 @@
+{
+  "name": "agent-skills-kit",
+  "version": "1.0.0",
+  "description": "Install agent skills and project rules for Claude Code, Cursor, Codex and other coding agents",
+  "bin": {
+    "agent-skills-kit": "install.js"
+  },
+  "files": [
+    "install.js",
+    "skills.txt",
+    "rules.md"
+  ],
+  "engines": {
+    "node": ">=16.7.0"
+  }
+}
